@@ -1,3 +1,3 @@
-Welcome to the << ddroid >> wiki!
+Welcome to the << ddroidd >> wiki!
 
 Soon ...
